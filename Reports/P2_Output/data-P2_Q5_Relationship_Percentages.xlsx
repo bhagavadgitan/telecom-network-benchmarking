@@ -1,0 +1,11 @@
+"company","relationship_role","unique_neighbors","total_neighbors","percentage"
+"Airtel","Customer",954,1736,54.95
+"Airtel","Peer",770,1736,44.35
+"Airtel","Provider",12,1736,0.69
+"Jio","Customer",206,212,97.17
+"Jio","Peer",5,212,2.36
+"Jio","Provider",1,212,0.47
+"Tata Communications","Customer",1339,1418,94.43
+"Tata Communications","Multiple roles",8,1418,0.56
+"Tata Communications","Peer",70,1418,4.94
+"Tata Communications","Provider",1,1418,0.07

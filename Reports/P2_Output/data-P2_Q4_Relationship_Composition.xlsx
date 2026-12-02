@@ -1,0 +1,11 @@
+"company","relationship_role","unique_neighbors"
+"Airtel","Customer",954
+"Airtel","Peer",770
+"Airtel","Provider",12
+"Jio","Customer",206
+"Jio","Peer",5
+"Jio","Provider",1
+"Tata Communications","Customer",1339
+"Tata Communications","Multiple roles",8
+"Tata Communications","Peer",70
+"Tata Communications","Provider",1
