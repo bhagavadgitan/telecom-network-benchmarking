@@ -76,18 +76,36 @@ telecom-network-benchmarking/
 ├── README.md
 │
 ├── Raw Data/
-│   └── Original CAIDA AS Relationships data
+│   └── 20261101.as-rel2.txt
 │
 ├── Processed Data/
-│   └── Cleaned AS relationship records
+│   └── 20261101.as-rel2-clean.txt
 │
 ├── SQL Scripts/
-│   └── SQL queries used for analysis
+│   ├── Phase 1/
+│   │   └── phase1_analysis.sql
+│   ├── Phase 2/
+│   │   └── phase2_analysis.sql
+│   ├── Phase 3/
+│   │   └── phase3_analysis.sql
+│   ├── Phase 4/
+│   │   └── phase4_analysis.sql
+│   └── Phase 5/
+│       └── phase5_analysis.sql
 │
 └── Reports/
-    ├── Query results
-    ├── Visualizations
-    └── Final benchmarking report
+    ├── P1_Output/
+    ├── P2_Output/
+    ├── P3_Output/
+    ├── P4_Output/
+    ├── P5_Output/
+    │
+    ├── BarCharts/
+    │   ├── direct_neighbor_connectivity.png
+    │   ├── peer_connectivity_percentage.png
+    │   └── exclusive_direct_neighbors.png
+    │
+    └── Final_Benchmarking_Report.pdf
 ```
 
 ### 1. Raw Data
